@@ -1,0 +1,147 @@
+@font-face {
+    font-family: Outfit;
+    src: url(Fonts/Outfit-Regular.ttf);
+    font-weight: 400;
+}
+@font-face {
+    font-family: Outfit-light;
+    src: url(Fonts/Outfit-Light.ttf);
+}
+@font-face {
+    font-family: Outfit-semibold;
+    src: url(Fonts/Outfit-SemiBold.ttf);
+}
+html{
+    font-size: 62.5%;
+}
+:root{
+    --Cyan-400: hsl(178, 100%, 50%);
+    --Cyan-trans: hsla(178, 100%, 50%, 0.405);
+    --Blue-500: hsl(215, 51%, 70%);
+    --Blue-800: hsl(215, 32%, 27%);
+    --Blue-main-BG: hsl(217, 54%, 11%);
+    --Blue-card-BG: hsl(216, 50%, 16%);
+    --White: hsl(0, 0%, 100%);
+    --Whiteish: hsla(0, 0%, 100%, 0.193);
+    --box-shadow-colour: 0px 26px 40px 13px hsla(220, 40%, 8%, 0.51);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+Body{
+    font-family: 'Outfit-light', sans-serif;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    min-block-size: 100svh;
+    font-size: 1.8rem;
+    background: var(--Blue-main-BG);
+    color: var(--Blue-500);
+}
+/* whole card */
+.card{
+    margin-left: auto;
+    margin-right: auto;
+}
+main{
+    background: var(--Blue-card-BG);
+    width: 35rem;
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+    margin: 2rem;
+    box-shadow:var(--box-shadow-colour);
+}
+/* Nft-img */
+.equilibrum{
+    border-radius: 1rem;
+    overflow: hidden;
+    position: relative;
+}
+
+.equilibrum img{
+    width: 100%;
+    display: block;
+}
+.eye{
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background-color: var(--Cyan-trans);
+    display: none;
+}
+.eye img{
+    position: absolute;
+    width: 5rem;
+    height: 5rem;
+    left: 43%;
+    top: 43%;
+    transform: translate(-50% -50%);
+}
+/* hover */
+.equilibrum:hover .eye{
+    display: block;
+    cursor: pointer;
+}
+/* Profile-img */
+.avatarr{
+    width: 4rem;
+    border-radius: 2rem;
+    border: solid var(--White) 1px;
+}
+/* header */
+header{
+    /* margin: 2rem 0; */
+    margin: 2rem 0 1rem 0;
+    font-size: 1.6rem;
+    letter-spacing: .1rem;
+}
+/* write-up */
+.write-up{
+    line-height: 1.6;
+
+}
+/* hover */
+.teffect:hover{
+    color: var(--Cyan-400);
+    cursor: pointer;
+}
+/* lists & Icons */
+.custom-icons{
+    display: flex;
+    border-bottom: 1px solid var(--Whiteish);
+    list-style-image: url(Images/icon-ethereum.svg);
+    text-align: center;
+    justify-content: center;
+    padding: .7rem 0 .5rem .8rem;
+    font-weight: 700;
+    color: var(--Cyan-400);
+}
+.custom-icons li {
+    margin: 1rem 1rem;
+}
+.custom-icons .days{
+    margin-inline-start: 9rem;
+    list-style-image: url(Images/icon-clock.svg);
+    color: var(--Blue-500);
+    font-weight: 500;
+}
+
+
+/* creation name */
+.credit{
+    display: flex;
+    margin: 1.5rem 0 0 .5rem;
+}
+.credit p{
+    margin-top: .8rem;
+    padding-inline-start: 2rem;
+}
+/* coloured texts */
+.white-text{
+    color: var(--White);
+}
